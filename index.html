@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AP Español Lit, 1er semestre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AP Español Literatura</h1>
+    <p>Primer semestre, autores, épocas y obras</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Estudio</h2>
+
+      <div class="controls">
+        <input id="search" type="text" placeholder="Buscar obra, autor o época">
+        <select id="epocaFilter">
+          <option value="">Todas las épocas</option>
+        </select>
+      </div>
+
+      <p id="count"></p>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Quiz rápido</h2>
+      <p id="question">Cargando pregunta...</p>
+      <div id="options" class="options"></div>
+      <p id="result"></p>
+      <button id="nextBtn">Siguiente pregunta</button>
+      <p id="score">Puntaje: 0 / 0</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
